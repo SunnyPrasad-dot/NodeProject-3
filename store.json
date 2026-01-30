@@ -1,0 +1,64 @@
+{
+  "todos": [
+    {
+      "username": "Inception",
+      "ID": 1,
+      "Rating": 9,
+      "Description": "A mind-bending thriller about dreams within dreams.",
+      "Genre": "Sci-Fi",
+      "Cast": [
+        "Leonardo DiCaprio",
+        "Joseph Gordon-Levitt",
+        "Elliot Page"
+      ]
+    },
+    {
+      "username": "Interstellar",
+      "ID": 2,
+      "Rating": 9,
+      "Description": "A space exploration movie about time, gravity, and survival.",
+      "Genre": "Sci-Fi",
+      "Cast": [
+        "Matthew McConaughey",
+        "Anne Hathaway",
+        "Jessica Chastain"
+      ]
+    },
+    {
+      "username": "Pushpa: The Rise",
+      "ID": 3,
+      "Rating": 8,
+      "Description": "An action drama based on red sandalwood smuggling.",
+      "Genre": "Action",
+      "Cast": [
+        "Allu Arjun",
+        "Rashmika Mandanna",
+        "Fahadh Faasil"
+      ]
+    },
+    {
+      "username": "3 Idiots",
+      "ID": 4,
+      "Rating": 9,
+      "Description": "A comedy-drama about friendship and the education system.",
+      "Genre": "Comedy",
+      "Cast": [
+        "Aamir Khan",
+        "R. Madhavan",
+        "Sharman Joshi"
+      ]
+    },
+    {
+      "username": "Bahubali: The Beginning",
+      "ID": 5,
+      "Rating": 9,
+      "Description": "An epic historical fantasy film.",
+      "Genre": "Drama",
+      "Cast": [
+        "Prabhas",
+        "Rana Daggubati",
+        "Anushka Shetty"
+      ]
+    }
+  ]
+}
